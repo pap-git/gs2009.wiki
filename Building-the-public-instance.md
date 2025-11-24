@@ -6,7 +6,7 @@ You might want to host your instance on your own domain and the server to public
 
  - There's still no public instance mode available on this frontend
    - like WaybackProxy
-   - actually host your own by yourself
+   - actually host your own by yourself (i mean IN PRIVATE)
  - Preferences are not saved per user, It's per instance
  - /gs2009settings can be accessible for everyone for now
    - somebudy might steal your api key and waste yours
